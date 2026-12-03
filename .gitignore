@@ -38,3 +38,11 @@ image copy.png
 workflow_check/
 crop_preview/
 wings_labeled_dataset*.zip
+
+# Local datasets / outputs
+crop_roboflow_v1*
+crop_yolo*/
+out_dw_check/
+ОтТимураТочки/
+проба/
+scratchpad_*.log
