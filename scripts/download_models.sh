@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Download the trained model weights into ./checkpoints/.
 #
-# The weights (~43 MB each) are NOT stored in git. They are published as assets
+# The weights (~20 MB each) are NOT stored in git. They are published as assets
 # on a GitHub Release. This script fetches them into the checkpoints/ folder the
 # app and API expect.
 #
@@ -11,11 +11,11 @@
 set -euo pipefail
 
 REPO="${REPO:-nurkal022/Beewings}"
-TAG="${TAG:-models-v1}"
+TAG="${TAG:-models-v2}"
 DEST="${BEEWINGS_CHECKPOINTS:-checkpoints}"
 
 # asset filename -> local filename
-FILES=("alpatov12.pt" "tofilski19.pt")
+FILES=("alpatov12.pt" "tofilski19.pt" "crop_yolo.pt")
 
 mkdir -p "$DEST"
 cd "$(dirname "$0")/.."

@@ -37,3 +37,4 @@ image copy.png
 .DS_Store
 workflow_check/
 crop_preview/
+wings_labeled_dataset*.zip
